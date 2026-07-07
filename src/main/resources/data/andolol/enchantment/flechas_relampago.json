@@ -1,0 +1,21 @@
+{
+  "anvil_cost": 4,
+  "description": {
+    "translate": "enchantment.andolol.flechas_relampago"
+  },
+  "max_cost": {
+    "base": 35,
+    "per_level_above_first": 12
+  },
+  "max_level": 3,
+  "min_cost": {
+    "base": 12,
+    "per_level_above_first": 12
+  },
+  "primary_items": "#andolol:enchantable/arrow_projectile_weapon",
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "#andolol:enchantable/arrow_projectile_weapon",
+  "weight": 4
+}

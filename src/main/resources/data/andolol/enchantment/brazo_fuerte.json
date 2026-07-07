@@ -1,0 +1,21 @@
+{
+  "anvil_cost": 4,
+  "description": {
+    "translate": "enchantment.andolol.brazo_fuerte"
+  },
+  "max_cost": {
+    "base": 45,
+    "per_level_above_first": 0
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 18,
+    "per_level_above_first": 0
+  },
+  "primary_items": "#andolol:enchantable/spear_only",
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "#andolol:enchantable/spear_only",
+  "weight": 3
+}

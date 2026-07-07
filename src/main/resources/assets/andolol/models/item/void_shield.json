@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/shield",
+  "textures": {
+    "layer0": "andolol:item/void_shield"
+  }
+}

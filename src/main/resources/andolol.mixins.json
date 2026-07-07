@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "com.andolol.mod.mixin",
+  "compatibilityLevel": "JAVA_22",
+  "mixins": [
+    "AbstractArrowMixin",
+    "EntityMixin",
+    "ItemStackMixin",
+    "LivingEntityMixin",
+    "PlayerMixin",
+    "SmithingMenuMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
